@@ -75,7 +75,8 @@ qa-intelligence/
 ├── docs/
 │   ├── architecture/
 │   ├── requirements/
-│   └── decisions/
+│   ├── decisions/
+│   └── plans/
 ├── docker/
 ├── docker-compose.yml
 └── README.md
